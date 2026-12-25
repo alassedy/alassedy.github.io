@@ -1,10 +1,179 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My Personal Site</title>
-  </head>
-  <body>
-    <h1>Hello, World!</h1>
-    <p>This is my dashboard hosted on GitHub Pages.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Merze, Ph.D. | Systems Engineering & Physical AI</title>
+  <meta name="description" content="Ahmed Merze, Ph.D. — Computer Engineering Ph.D., Database & Full-Stack Systems Engineer, Physical AI & Deep Reinforcement Learning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">Ahmed Merze, <span class="muted">Ph.D.</span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#trustworthy-ai">Trustworthy AI</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+        <a href="cv.pdf" class="nav-cv" target="_blank" rel="noopener">CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Computer Engineering Ph.D. &middot; Production Systems &middot; Physical AI</p>
+        <h1>Bridging Deep Reinforcement Learning Research with Reliable Production Systems</h1>
+        <p class="lead">
+          Database Administrator, Full-Stack Systems Engineer, and Ph.D. in Computer Engineering with over 20 years of experience building high-volume data pipelines, self-hosted platforms, and Physical AI architectures. Focused on <strong>Trustworthy AI</strong>, local model execution, and resilient automation.
+        </p>
+        <div class="cta-group">
+          <a href="cv.pdf" class="btn btn-primary" target="_blank" rel="noopener">Download CV (PDF)</a>
+          <a href="https://orcid.org/0009-0006-6194-4795" class="btn btn-secondary" target="_blank" rel="noopener">Research &amp; ORCID</a>
+          <a href="#contact" class="btn btn-ghost">Direct Email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trustworthy AI & Systems Guardrails -->
+    <section id="trustworthy-ai" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Trustworthy AI &amp; Systems Guardrails</h2>
+          <p>Practical engineering controls for secure, auditable, and resilient AI deployments.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <span class="mono-tag">01 / ISOLATION</span>
+            <h3>Local Model Execution</h3>
+            <p>Running open-weight LLMs locally via Ollama and llama.cpp in controlled environments to eliminate unnecessary external data exposure and keep sensitive workflows private.</p>
+          </article>
+          <article class="card">
+            <span class="mono-tag">02 / VERIFICATION</span>
+            <h3>Pre-Execution Validation</h3>
+            <p>Separating automated inspection, schema validation, and reconciliation layers from downstream execution to minimize agent errors and protect production databases.</p>
+          </article>
+          <article class="card">
+            <span class="mono-tag">03 / AUDITABILITY</span>
+            <h3>Synchronization &amp; Traceability</h3>
+            <p>Designing deterministic logging, change-data-capture pipelines, and clear failure-recovery paths so every automated decision remains traceable and reversible.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Architecture & Research -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Architecture &amp; Systems</h2>
+          <p>Representative engineering work framed by problem, architecture, and measurable impact.</p>
+        </div>
+        <div class="grid grid-2">
+          <article class="card project-card">
+            <span class="mono-tag">DATA &amp; AUTOMATION</span>
+            <h3>High-Volume Data Reconciliation Pipelines</h3>
+            <p><strong>Problem:</strong> Processing recurring, high-volume telecom billing and traffic records across multiple external feeds without manual bottlenecks.</p>
+            <p><strong>Architecture:</strong> Automated SFTP ingestion, validation scripts, structured MySQL storage, and scheduled exception reporting.</p>
+            <p><strong>Impact:</strong> Reduced manual reconciliation overhead, improved anomaly detection speed, and supported structured dispute resolution.</p>
+          </article>
+
+          <article class="card project-card">
+            <span class="mono-tag">DATABASE ENGINEERING</span>
+            <h3>Python CDC Binary Log Bridge</h3>
+            <p><strong>Problem:</strong> Keeping two Windows-hosted MySQL 8.0 servers synchronized reliably across separated network environments.</p>
+            <p><strong>Architecture:</strong> Custom Python Change Data Capture (CDC) bridge consuming binary logs with controlled state tracking and error handling.</p>
+            <p><strong>Impact:</strong> Maintained data consistency across environments without intrusive schema changes or heavy commercial middleware.</p>
+          </article>
+
+          <article class="card project-card">
+            <span class="mono-tag">SELF-HOSTED INFRASTRUCTURE</span>
+            <h3>Containerized Support &amp; AI Platforms</h3>
+            <p><strong>Problem:</strong> Deploying responsive customer-support and conversational workflows while retaining full operational and data ownership.</p>
+            <p><strong>Architecture:</strong> Self-hosted open-source stacks (Chatwoot CE, Rasa 3.x, Docker) on Ubuntu Linux VMs exposed securely via Cloudflare Tunnel.</p>
+            <p><strong>Impact:</strong> Delivered maintainable, vendor-independent communication platforms with strong network isolation.</p>
+          </article>
+
+          <article class="card project-card">
+            <span class="mono-tag">PHYSICAL AI / DRL</span>
+            <h3>Deep Reinforcement Learning for Toolpath Optimization</h3>
+            <p><strong>Problem:</strong> Improving efficiency, productivity, and scalability in FFF 3D printing systems with complex physical constraints.</p>
+            <p><strong>Architecture:</strong> Enhanced DRL agent architectures featuring Count-Prioritized Replay, curriculum learning, and global structure-aware Radon projections.</p>
+            <p><strong>Impact:</strong> Published peer-reviewed research in <em>JESTCH</em> (Vol. 72, 2025) and defended Ph.D. dissertation in January 2026.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Metrics -->
+    <section id="research" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Academic Profile &amp; Impact</h2>
+          <p>Combining applied doctoral research with two decades of production engineering.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-value">Ph.D.</span>
+            <span class="stat-label">Computer Engineering, Ankara Yıldırım Beyazıt University (Jan 2026)</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">20+ yrs</span>
+            <span class="stat-label">Experience across databases, full-stack dev, and systems integration</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">JESTCH</span>
+            <span class="stat-label">Peer-reviewed article (Vol. 72, 2025) &amp; conference proceedings</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">ORCID</span>
+            <span class="stat-label"><a href="https://orcid.org/0009-0006-6194-4795" target="_blank" rel="noopener">0009-0006-6194-4795</a></span>
+          </div>
+        </div>
+
+        <div class="pub-list">
+          <h3>Selected Publications</h3>
+          <ul>
+            <li>
+              <strong>Advanced deep reinforcement learning for optimizing 3D printing toolpaths: A framework with enhanced agent architectures, Count-Prioritized Replay, and curriculum learning.</strong>
+              <span class="pub-meta">Engineering Science and Technology, an International Journal (Vol. 72, 2025).</span>
+            </li>
+            <li>
+              <strong>Global Structure-Aware Toolpath Optimization via Deep Reinforcement Learning with Radon Projections.</strong>
+              <span class="pub-meta">4th International Ankara Scientific Research and Innovation Congress (Nov 2025).</span>
+            </li>
+            <li>
+              <strong>Improving Efficiency, Productivity, and Scalability in FFF 3D Printing Systems by Using Deep Reinforcement Learning.</strong>
+              <span class="pub-meta">Ph.D. Dissertation, Graduate School of Natural and Applied Sciences, AYBU (Jan 2026).</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <h2>Contact</h2>
+        <p class="muted">Open to Research Engineering, AI Systems, and Scientist opportunities.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:contact@merze.uk" class="mono-link">contact@merze.uk</a>
+        <a href="https://github.com/alassedy" target="_blank" rel="noopener" class="mono-link">GitHub</a>
+        <a href="https://orcid.org/0009-0006-6194-4795" target="_blank" rel="noopener" class="mono-link">ORCID</a>
+        <a href="cv.pdf" target="_blank" rel="noopener" class="mono-link">Download CV</a>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Ahmed Merze, Ph.D. &middot; Hosted on GitHub Pages (merze.uk)</p>
+    </div>
+  </footer>
+</body>
 </html>
