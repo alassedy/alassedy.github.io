@@ -120,6 +120,30 @@ a:hover {
   border-bottom: 1px solid var(--border);
 }
 
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-media {
+  justify-self: end;
+  width: 100%;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
 .eyebrow {
   font-family: var(--font-mono);
   font-size: 0.85rem;
@@ -395,6 +419,18 @@ a:hover {
   line-height: 1.2;
   letter-spacing: -0.02em;
   margin-bottom: 1rem;
+}
+
+@media (max-width: 840px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .hero-media {
+    order: -1;
+    justify-self: start;
+    width: 170px;
+  }
 }
 
 @media (max-width: 640px) {
